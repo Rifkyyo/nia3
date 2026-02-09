@@ -1,0 +1,398 @@
+/* START HEADER STYLE */
+body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f8f9fa;
+        }
+
+        /* Navbar */
+        nav {
+            background: #0d6efd;
+            padding: 12px 20px;
+            margin-bottom: 20px;
+        }
+
+        nav .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav li {
+            margin-right: 15px;
+        }
+
+        nav .right {
+            color: white;
+            font-size: 14px;
+        }
+
+        nav .right a {
+            background: #dc3545;
+            padding: 6px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+
+        /* Container */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+        }
+/* END HEADER STYLE */
+
+/* START ADMIN ASPIRASI STYLE */
+/* umum */
+.box {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.08);
+}
+
+h3, h5 {
+    margin-top: 0;
+}
+
+/* Form */
+form.filter-form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+form.filter-form input,
+form.filter-form select,
+form.filter-form button {
+    padding: 8px;
+    font-size: 14px;
+}
+
+form.filter-form input[type="date"],
+form.filter-form select {
+    flex: 1;
+}
+
+form.filter-form button {
+    background: #0d6efd;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form.filter-form button:hover {
+    background: #084298;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    vertical-align: top;
+}
+
+table th {
+    background: #f1f1f1;
+}
+
+.badge {
+    background: #6c757d;
+    color: white;
+    padding: 3px 6px;
+    font-size: 11px;
+    border-radius: 4px;
+}
+
+.lokasi {
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+/* Form update */
+.update-box {
+    background: #f8f9fa;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.update-box input,
+.update-box select {
+    width: 100%;
+    padding: 5px;
+    margin-bottom: 6px;
+    font-size: 13px;
+}
+
+.update-box button {
+    width: 100%;
+    padding: 6px;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.update-box button:hover {
+    background: #084298;
+}
+/* END ADMIN ADPIRASI STYLE */
+
+/* START ADMIN KATEGORI STYLE */
+/* Box utama */
+.category-box {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 600px;
+}
+
+/* Judul */
+.category-box h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Form tambah kategori */
+.add-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.add-form input {
+    flex: 1;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.add-form button {
+    padding: 8px 14px;
+    background: #0d6efd;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.add-form button:hover {
+    background: #084298;
+}
+
+/* Table */
+.category-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.category-table th,
+.category-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.category-table th {
+    background: #f1f1f1;
+}
+
+/* Tombol hapus */
+.delete-btn {
+    display: inline-block;
+    padding: 5px 10px;
+    border: 1px solid #dc3545;
+    color: #dc3545;
+    text-decoration: none;
+    font-size: 12px;
+    border-radius: 4px;
+}
+
+.delete-btn:hover {
+    background: #dc3545;
+    color: #fff;
+}
+/* END ADMIN KATEGORI STYLE */
+
+/* START LOGIN STYLE */
+/* Layout tengah */
+.center-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+/* Box card */
+.auth-box {
+    width: 350px;
+    background: #ffffff;
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Judul */
+.auth-box h4 {
+    margin-bottom: 20px;
+}
+
+/* Input */
+.auth-box input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Button */
+.auth-box button {
+    width: 100%;
+    padding: 10px;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.auth-box button:hover {
+    background: #084298;
+}
+/* END LOGIN STYLE */
+
+/* START SISWA FORM STYLE */
+/* Box form */
+.form-box {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 600px;
+}
+
+/* Judul */
+.form-box h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Input & textarea */
+.form-box select,
+.form-box input,
+.form-box textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Button */
+.form-box button {
+    background: #198754;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.form-box button:hover {
+    background: #146c43;
+}
+/* END SISWA FORM STYLE */
+
+/* START SISWA HISTORI STYLE */
+/* Box utama */
+.history-box {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Item histori */
+.history-item {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Lokasi */
+.history-item h5 {
+    margin: 0 0 5px 0;
+}
+
+/* Waktu */
+.time-badge {
+    display: inline-block;
+    background: #6c757d;
+    color: #fff;
+    padding: 4px 7px;
+    font-size: 12px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+/* Isi aspirasi */
+.history-item p {
+    margin: 10px 0;
+}
+
+/* Status box */
+.status-box {
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Badge status */
+.status {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 12px;
+}
+
+.status-success {
+    background: #198754;
+}
+
+.status-warning {
+    background: #ffc107;
+    color: #000;
+}
+/* END SISWA HISTORI STYLE */
